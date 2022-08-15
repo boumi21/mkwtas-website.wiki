@@ -1,5 +1,5 @@
 ## Requirements
-- [ ] [Having a local mkwtas working](https://github.com/boumi21/mkwtas-website/wiki/How-to-install-mkwtas-on-your-machine) (unless wording changes)
+- [x] [Having a local mkwtas working](https://github.com/boumi21/mkwtas-website/wiki/How-to-install-mkwtas-on-your-machine) (unless wording changes)
 
 ## How to
 1. Verify that your [issue](https://github.com/boumi21/mkwtas-website/issues) does not already exist.
