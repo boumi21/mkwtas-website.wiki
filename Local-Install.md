@@ -5,6 +5,8 @@
  - [x] A Github account (and basic Git knowledge)
  - [x] A Discord Account for website's authentication
 
+***
+
 ## Get the code
 If you are unsure on how to clone a Github repository, please check this [help](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository).
 
@@ -12,6 +14,10 @@ If you are unsure on how to clone a Github repository, please check this [help](
 	 - **NB : *You can choose something else than "mkwtas_website" for your website's folder. But keep that in mind and replace it when needed.***
  
  - From this point, if you started your Apache web server, you can go on http://localhost/mkwtas_website/wait.php. If you don't see a page appear and get an error, please ensure you did the previous steps correctly.
+
+
+***
+
 
 ## Configure the website
 Your web server is running and it seems like you can access mkwtas locally. That's a very nice start :ok_man:
@@ -46,6 +52,9 @@ Now that your database and discord application are set up, we need to add their 
 5. Add your Discord ID in the list of Authorized Admins
 	a. [How to find your Discord ID](https://www.pcguide.com/discord/how-to/find-id/) 
 	b. ***E.g.*** : admins[275685742183972865] = "boumi21"
+
+
+***
 
 
 ## Test time!
