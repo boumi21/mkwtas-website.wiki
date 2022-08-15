@@ -47,11 +47,11 @@ Now that your database and discord application are set up, we need to add their 
 2.  Duplicate ***config.ini.template***
 3.  Rename the duplicated file in ***config.ini***
 4.  Edit the ***config.ini*** file as follow :
-	a. Edit the ***database*** variables if needed
-	b. Edit ***id*** & ***secret*** from the ***discord*** variables with your **Client ID** and **Client Secret** that you saved previously
+	- Edit the ***database*** variables if needed
+	- Edit ***id*** & ***secret*** from the ***discord*** variables with your **Client ID** and **Client Secret** that you saved previously
 5. Add your Discord ID in the list of Authorized Admins
-	a. [How to find your Discord ID](https://www.pcguide.com/discord/how-to/find-id/) 
-	b. ***E.g.*** : admins[275685742183972865] = "boumi21"
+	- [How to find your Discord ID](https://www.pcguide.com/discord/how-to/find-id/) 
+	- ***E.g.*** : admins[275685742183972865] = "boumi21"
 
 
 ***
