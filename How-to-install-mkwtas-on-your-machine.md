@@ -28,8 +28,8 @@ It still needs a few more steps to have it running with everything ready!
 mkwtas.com is slightly less interesting wihtout any TAS :thinking: Let's add some data!
 - Start the MySQL service from your XAMPP instance
 - Go on http://localhost/phpmyadmin/ and create a new database named "***db_mkwtas***"
-- After selecting your new database, click on ***import*** on top of the page and select the file "***db_mkwtas.sql***" located in ***database/db_mkwtas.sql***. Then click on "***Go***" at the bottom of the page (no need to change others parameters).
-- After a while, you should have the database imported on your MySQL server. IMAGE OF PHPMYADMIN
+- After selecting your new database, click on ***import*** on top of the page and select the file "***db_mkwtas.sql***" located in ***database/db_mkwtas.sql***. Then click on "***Import***" at the bottom of the page (no need to change others parameters).
+- After a while, you should have the database imported on your MySQL server.
 
 ### Set up a discord application
 mkwtas.com uses Discord authentication to let administrators manage the site. We need to register a new application on Discord that mkwtas.com will call.
@@ -52,6 +52,7 @@ Now that your database and discord application are set up, we need to add their 
 5. Add your Discord ID in the list of Authorized Admins
 	- [How to find your Discord ID](https://www.pcguide.com/discord/how-to/find-id/) 
 	- ***E.g.*** : admins[275685742183972865] = "boumi21"
+6. If your website folder is not named "mkwtas-website", go in `php_scripts/constant.php` and edit the _SITE_FOLDER_ variable.
 
 
 ***
